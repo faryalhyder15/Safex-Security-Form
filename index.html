@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SafeX Security | Next-Gen Cyber Defense & Automation</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="#" class="brand-logo">Safe<span>X</span> Solutions</a>
+      <a href="#contact" class="btn-nav">Get Free Audit</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <div class="hero-content">
+      <span class="badge">Enterprise-Grade Security</span>
+      <h1>Protect Your Digital Assets Before Vulnerabilities Are Exploited</h1>
+      <p>SafeX delivers continuous vulnerability testing, 24/7 SOC monitoring, and intelligent workflow automation designed for growing businesses.</p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn-primary">Request Free Security Consultation</a>
+        <a href="#services" class="btn-secondary">Explore Services</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Services Section -->
+<section id="services" class="services-section">
+  <div class="section-title">
+    <span class="section-badge">Capabilities</span>
+    <h2>Cyber Defense & Security Automation</h2>
+    <p>Comprehensive security solutions designed to protect your infrastructure and optimize operations.</p>
+  </div>
+
+  <div class="services-grid">
+    <!-- Card 1: VAPT -->
+    <div class="service-card highlight-card">
+      <div class="card-header">
+        <div class="service-icon">🛡️</div>
+        <span class="card-badge">Most Requested</span>
+      </div>
+      <h3>Vulnerability & Penetration Testing (VAPT)</h3>
+      <p>Identify and patch critical security flaws across web apps, APIs, and cloud networks before attackers exploit them.</p>
+      
+      <ul class="service-features">
+        <li>✓ Web App & API Pentesting</li>
+        <li>✓ OWASP Top 10 Audits</li>
+        <li>✓ Remediation Roadmaps</li>
+      </ul>
+      <a href="#contact" data-service="vapt" class="card-link">Request Security Audit &rarr;</a>
+    </div>
+
+    <!-- Card 2: SOC -->
+    <div class="service-card">
+      <div class="card-header">
+        <div class="service-icon">👁️</div>
+        <span class="card-badge badge-secondary">24/7 Protection</span>
+      </div>
+      <h3>SOC-as-a-Service</h3>
+      <p>Around-the-clock threat monitoring, automated incident response, and proactive threat hunting managed by certified security engineers.</p>
+
+      <ul class="service-features">
+        <li>✓ Real-Time Log Monitoring</li>
+        <li>✓ Rapid Threat Containment</li>
+        <li>✓ Compliance Reporting</li>
+      </ul>
+      <a href="#contact" data-service="soc" class="card-link">Explore SOC Coverage &rarr;</a>
+    </div>
+
+    <!-- Card 3: AI Automation -->
+    <div class="service-card">
+      <div class="card-header">
+        <div class="service-icon">⚡</div>
+        <span class="card-badge badge-accent">Next-Gen</span>
+      </div>
+      <h3>AI Workflow Automation</h3>
+      <p>Streamline security triage, automate routine compliance tasks, and accelerate incident investigation with intelligent workflows.</p>
+
+      <ul class="service-features">
+        <li>✓ Automated Security Triage</li>
+        <li>✓ Compliance & Evidence Checks</li>
+        <li>✓ Custom API Automations</li>
+      </ul>
+      <a href="#contact" data-service="ai-automation" class="card-link">Automate Operations &rarr;</a>
+    </div>
+  </div>
+</section>
+
+  <!-- Lead Intake Form Section -->
+  <section id="contact" class="form-section">
+    <main class="form-container">
+      <header class="form-header">
+        <h2>Schedule Your Consultation</h2>
+        <p>Fill out the form below and our security team will reach out within 24 hours.</p>
+      </header>
+
+      <!-- Success Feedback Banner -->
+      <div id="success-message" class="alert alert-success" role="status" aria-live="polite" hidden tabindex="-1">
+        <span class="alert-icon" aria-hidden="true">✓</span>
+        <div>
+          <strong>Consultation Request Received!</strong>
+          <p>Thank you for reaching out. A SafeX specialist will respond within 24 hours.</p>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <form id="intake-form" novalidate>
+
+        <!-- Name Field -->
+        <div class="form-group">
+          <label for="full-name">Full Name <span class="required" aria-hidden="true">*</span></label>
+          <input 
+            type="text" 
+            id="full-name" 
+            name="fullName" 
+            autocomplete="name" 
+            aria-required="true"
+            aria-describedby="name-error"
+          />
+          <div id="name-error" class="error-message" role="alert"></div>
+        </div>
+
+        <!-- Email Field -->
+        <div class="form-group">
+          <label for="email">Email Address <span class="required" aria-hidden="true">*</span></label>
+          <input 
+            type="email" 
+            id="email" 
+            name="email" 
+            autocomplete="email" 
+            aria-required="true"
+            aria-describedby="email-error"
+          />
+          <div id="email-error" class="error-message" role="alert"></div>
+        </div>
+
+        <!-- Company Field -->
+        <div class="form-group">
+          <label for="company">Company / Business Name <span class="optional">(Optional)</span></label>
+          <input 
+            type="text" 
+            id="company" 
+            name="company" 
+            autocomplete="organization"
+          />
+        </div>
+
+        <!-- Service Selection -->
+        <div class="form-group">
+          <label for="service">Service Interested In <span class="required" aria-hidden="true">*</span></label>
+          <select 
+            id="service" 
+            name="service" 
+            aria-required="true"
+            aria-describedby="service-error"
+          >
+            <option value="">-- Select a Service --</option>
+            <option value="vapt">Vulnerability & Penetration Testing (VAPT)</option>
+            <option value="soc">SOC-as-a-Service (24/7 Monitoring)</option>
+            <option value="ai-automation">AI Security & Workflow Automation</option>
+            <option value="web-dev">Web Development & Security Hardening</option>
+          </select>
+          <div id="service-error" class="error-message" role="alert"></div>
+        </div>
+
+        <!-- Message Field -->
+        <div class="form-group">
+          <label for="message">Project Scope / Details <span class="required" aria-hidden="true">*</span></label>
+          <textarea 
+            id="message" 
+            name="message" 
+            rows="5" 
+            aria-required="true"
+            aria-describedby="message-error"
+            placeholder="Tell us briefly about your business infrastructure or security goals..."
+          ></textarea>
+          <div id="message-error" class="error-message" role="alert"></div>
+        </div>
+
+        <!-- Submit Button -->
+        <button type="submit" id="submit-btn" class="btn-submit">
+          <span class="btn-text">Request Free Consultation</span>
+          <span class="spinner" hidden aria-hidden="true"></span>
+        </button>
+
+      </form>
+    </main>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; 2026 SafeX Security Solutions. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
